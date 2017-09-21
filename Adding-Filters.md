@@ -18,7 +18,7 @@ When copying an existing filter, make sure to edit the **src** directory with in
 
 ### 4. Documentation
 
-Update the **scripts/jsdoc.config.json` to include the path to the source files for the filter. Make sure that the class description, example and images match the name of the output.
+Update the **scripts/jsdoc.config.json** to include the path to the source files for the filter. Make sure that the class description, example and images match the name of the output.
 
 ### 5. Update "all"
 
