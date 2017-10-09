@@ -1,10 +1,10 @@
 The process for adding a new filter is complicate because of all the places where examples, screenshots, documentation and code are generated. The easy way is to copy an existing filter (e.g., **filters/bloom**). _Note: do not copy the **filters/all** folder as this is the combined package for all filters._
 
-### 1. Package
+### ☑️ Package
 
 Make sure to update the `name`, `module` and `main` fields in the **package.json** file. The `name` should follow the format `@pixi/filter-*` where `*` is the [kebab-cased](https://en.wikipedia.org/wiki/Letter_case#Special_case_styles) name. The `module` field should be in the format `lib/filter-*.es.min.js` and the `main` field should be in the format `lib/filter-*.min.js`.
 
-### 2. README's
+### ☑️ README's
 
 There are three README.md files that need to be updated:
 
@@ -12,23 +12,23 @@ There are three README.md files that need to be updated:
 * The repo's README.md
 * The **pixi-filters** README.md in **filters/all/README.md**
 
-### 3. Source Files
+### ☑️  Source Files
 
 When copying an existing filter, make sure to edit the **src** directory with in the filter. Make sure to edit the **index.js** the main filter file, the filter's namespace at the bottom of the main filter file (e.g. `PIXI.filters.NewFilter = NewFilter;`), and the name of the fragment file and import.
 
-### 4. Documentation
+### ☑️  Documentation
 
 Update the **scripts/jsdoc.config.json** to include the path to the source files for the filter. Make sure that the class description, example and images match the name of the output.
 
-### 5. Update "all"
+### ☑️  Update "all"
 
 * Add the new filters to the `devDependencies` of **filters/all/package.json**
 * Add a new line to export filter from **filters/all/src/index.js**
 
-### 6. Add To Examples
+### ☑️  Add To Examples
 
 Update **examples/index.html** to add the new filter. There are two types of filters that can be added, whole scene filters and per-fish filters. Following the existing example for adding to one of these spots.
 
-### 7. Screenshot
+### ☑️  Screenshot
 
 The documentation and readme files contain previews of each filter. To add a new filter, edit **tools/screenshots/config.json** and add a new entry for the filter to the `images` collection. This will auto-generate a PNG file when running `npm run build`. If the filter is better shown animated, it's also possible to create a GIF animation. There are examples of both, for instance, BloomFilter (static PNG) and ShockwaveFilter (animated GIF).
