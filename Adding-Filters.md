@@ -4,6 +4,10 @@ The process for adding a new filter is complicate because of all the places wher
 
 Make sure to update the `name`, `module` and `main` fields in the **package.json** file. The `name` should follow the format `@pixi/filter-*` where `*` is the [kebab-cased](https://en.wikipedia.org/wiki/Letter_case#Special_case_styles) name. The `module` field should be in the format `lib/filter-*.es.min.js` and the `main` field should be in the format `lib/filter-*.min.js`.
 
+### ☑️ Typings
+
+Update the local **types.d.ts** file to update to the API of the new filter. Also, update the **filters/all/types.d.ts** to add the same typings.
+
 ### ☑️ README's
 
 There are three README.md files that need to be updated:
