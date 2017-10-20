@@ -40,11 +40,11 @@ The documentation and readme files contain previews of each filter. To add a new
 ### ☑️  Check the list of modified global files
 
 ```
-	modified:   filters/all/src/index.js
-	modified:   filters/all/package.json
-	modified:   filters/all/types.d.ts
-	modified:   filters/all/README.md
-	modified:   examples/index.html
-	modified:   tools/screenshots/config.json
-	modified:   README.md
+modified:   filters/all/src/index.js
+modified:   filters/all/package.json
+modified:   filters/all/types.d.ts
+modified:   filters/all/README.md
+modified:   examples/index.html
+modified:   tools/screenshots/config.json
+modified:   README.md
 ```
