@@ -37,7 +37,7 @@ Update **examples/index.html** to add the new filter. There are two types of fil
 
 The documentation and readme files contain previews of each filter. To add a new filter, edit **tools/screenshots/config.json** and add a new entry for the filter to the `images` collection. This will auto-generate a PNG file when running `npm run build`. If the filter is better shown animated, it's also possible to create a GIF animation. There are examples of both, for instance, BloomFilter (static PNG) and ShockwaveFilter (animated GIF).
 
-### ☑️  Check the list of modified files
+### ☑️  Check the list of modified global files
 
 ```
 	modified:   filters/all/src/index.js
