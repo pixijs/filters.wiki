@@ -82,21 +82,21 @@ export default {
 
 ```json
 {
-    "compilerOptions": {
-        "moduleResolution": "es6",
-        "target": "es5",
-        "removeComments": true,
-        "noImplicitAny": true,
-        "preserveConstEnums": true,
-        "sourceMap": true,
-        "inlineSources": true
-    },
-    "include": [
-        "src/**/*"
-    ],
-    "exclude": [
-        "node_modules"
-    ]
+  "compilerOptions": {
+    "moduleResolution": "es6",
+    "target": "es5",
+    "removeComments": true,
+    "noImplicitAny": true,
+    "preserveConstEnums": true,
+    "sourceMap": true,
+    "inlineSources": true
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
 }
 ```
 
