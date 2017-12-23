@@ -29,9 +29,9 @@ Make sure that the class description, example and images match the name of the o
 * Add the new filters to the `devDependencies` of **filters/all/package.json**
 * Add a new line to export filter from **filters/all/src/index.js**
 
-### ☑️  Add To Examples
+### ☑️  Add To Demo
 
-Update **examples/index.html** to add the new filter. There are two types of filters that can be added, whole scene filters and per-fish filters. Following the existing example for adding to one of these spots.
+Update **tools/demo/src/filters/** to add the new filter. Add a new configuration for the demo as well as update **index.js** to add to the list. Make sure to add in alphabetical order.
 
 ### ☑️  Screenshot
 
@@ -44,7 +44,7 @@ modified:   filters/all/src/index.js
 modified:   filters/all/package.json
 modified:   filters/all/types.d.ts
 modified:   filters/all/README.md
-modified:   examples/index.html
+modified:   tools/demo/src/filters/index.js
 modified:   tools/screenshots/config.json
 modified:   README.md
 ```
