@@ -1,4 +1,4 @@
-The process for adding a new filter is complicate because of all the places where examples, screenshots, documentation and code are generated. The easy way is to copy an existing filter (e.g., **filters/bloom**). _Note: do not copy the **filters/all** folder as this is the combined package for all filters._
+The process for adding a new filter is complicate because of all the places where examples, screenshots, documentation and code are generated. The easy way is to copy an existing filter (e.g., **filters/bloom**). _Note: do not copy the **lib** & **node_modules** under the filter folder._
 
 ### ☑️ Package
 
@@ -6,7 +6,7 @@ Make sure to update the `name`, `module` and `main` fields in the **package.json
 
 ### ☑️ Typings
 
-Update the local **types.d.ts** file to update to the API of the new filter. Also, update the **filters/all/types.d.ts** to add the same typings.
+Update the local **types.d.ts** file to update to the API of the new filter. Also, update the **bundle/types.d.ts** to add the same typings.
 
 ### ☑️ README's
 
@@ -14,7 +14,7 @@ There are three README.md files that need to be updated:
 
 * The filter's README.md (update the module name and class name)
 * The repo's README.md
-* The **pixi-filters** README.md in **filters/all/README.md**
+* The **pixi-filters** README.md in **bundle/README.md**
 
 ### ☑️  Source Files
 
@@ -24,10 +24,10 @@ When copying an existing filter, make sure to edit the **src** directory with in
 
 Make sure that the class description, example and images match the name of the output.
 
-### ☑️  Update "all"
+### ☑️  Update "bundle"
 
-* Add the new filters to the `devDependencies` of **filters/all/package.json**
-* Add a new line to export filter from **filters/all/src/index.js**
+* Add the new filters to the `dependencies` of **bundle/package.json**
+* Add a new line to export filter from **bundle/src/index.js**
 
 ### ☑️  Add To Demo
 
