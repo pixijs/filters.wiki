@@ -40,11 +40,29 @@ The documentation and readme files contain previews of each filter. To add a new
 ### ☑️  Check the list of modified global files
 
 ```
-modified:   filters/all/src/index.js
-modified:   filters/all/package.json
-modified:   filters/all/types.d.ts
-modified:   filters/all/README.md
+modified:   bundle/src/index.js
+modified:   bundle/package.json
+modified:   bundle/types.d.ts
+modified:   bundle/README.md
 modified:   tools/demo/src/filters/index.js
 modified:   tools/screenshots/config.json
 modified:   README.md
 ```
+
+### ☑️  There are maybe some new files like these
+```
+added:   filter/[foo-bar]/package.json
+added:   filter/[foo-bar]/types.d.ts
+added:   filter/[foo-bar]/README.md
+added:   filter/[foo-bar]/LICENSE
+
+added:   filter/[foo-bar]/src/[FooBarFilter].js
+added:   filter/[foo-bar]/src/[foo-bar].vert
+added:   filter/[foo-bar]/src/[foo-bar].frag
+
+added:   tools/demo/src/filters/[foo-bar].js
+```
+* `foo bar` is your filter's name.
+* `.vert` & `.frag` are not required.
+
+
