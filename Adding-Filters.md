@@ -59,6 +59,7 @@ added:   filter/[foo-bar]/LICENSE
 added:   filter/[foo-bar]/src/[FooBarFilter].js
 added:   filter/[foo-bar]/src/[foo-bar].vert
 added:   filter/[foo-bar]/src/[foo-bar].frag
+added:   filter/[foo-bar]/src/index.js
 
 added:   tools/demo/src/filters/[foo-bar].js
 ```
