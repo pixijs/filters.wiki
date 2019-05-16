@@ -34,6 +34,7 @@ import resolve from "rollup-plugin-node-resolve";
 import commonjs from "rollup-plugin-commonjs";
 
 export default {
+    name: "example",
     input: "src/index.ts",
     output: {
         file: "bundle.js",
